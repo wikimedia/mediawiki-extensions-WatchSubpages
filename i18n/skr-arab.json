@@ -1,0 +1,19 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"watchsubpages": "ذیلی ورقے ݙیکھو",
+	"watchsubpagesprefix": "ایں دے ذیلی ورقے ݙکھاؤ:",
+	"watchsubpages-nochanges": "تہاݙی ݙیکھ بھال تندیر وچ کوئی تبدیلی کائنی تھئی۔",
+	"watchsubpages-submit": "ورقے شامل کرو",
+	"tooltip-watchsubpages-submit": "ورقے شامل کرو",
+	"watchsubpages-legend": "ݙیکھ بھال تندیر وچ ورقے شامل کرو",
+	"watchsubpages-desc": "ہک ورقے دے سارے ذیلی ورقے چھیتی [[Special:WatchSubpages|شامل کرو]] ݙیکھ بھال تندیر وچ",
+	"watchsubpages-explain": "ہیٹھاں اپݨی ݙیکھ بھال تندیر وچ شامل کرݨ آلے ورقے چݨو۔\nورقہ شامل کرݨ کیتے ایندے نال آلے ڈبے تے نشان لاؤ تے \"{{int:watchsubpages-submit}}\" تے کلک کرو۔\n\nجݙاں کئی ورقیاں تے نشان لاؤ یا ہٹاؤ، شفٹ کلید دبا رکھݨ نال تساں حد دے ݙوہاں سراں تے کلک کر کے لڳاتار چیک ڈبے چݨ سڳدے او۔",
+	"watchsubpages-added-expiry": "{{PLURAL:$1|ہک عنوان|$1 عنوان}} $2 کیتے شامل کیتے ڳئے:",
+	"watchsubpages-added-indefinitely": "{{PLURAL:$1|ہک عنوان|$1 عنوان}} مستقل طور تے شامل کیتے ڳئے:",
+	"action-watchsubpages": "صفحے دے سارے ذیلی صفحے چھیتی ذاتی واچ لسٹ وچ رلاؤ",
+	"right-watchsubpages": "صفحے دے سارے ذیلی صفحے ذاتی واچ لسٹ وچ جلدی شامل کرو"
+}
